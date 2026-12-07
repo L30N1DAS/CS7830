@@ -1,0 +1,61 @@
+Model,Property Group,Slice,Num Test Triples,Baseline MRR,Slice MRR,MRR % Change,Baseline Hits@10,Slice Hits@10,Hits@10 % Change
+TransE,Cardinality,1-to-1,192,0.3062,0.4883,59.47,0.4874,0.5625,15.42
+TransE,Cardinality,1-to-N,1290,0.3062,0.2444,-20.17,0.4874,0.3694,-24.21
+TransE,Cardinality,N-to-1,4490,0.3062,0.4051,32.32,0.4874,0.4958,1.73
+TransE,Cardinality,N-to-M,14466,0.3062,0.2786,-9.02,0.4874,0.4943,1.42
+TransE,Symmetry,Symmetric,536,0.3062,0.1755,-42.67,0.4874,0.5756,18.1
+TransE,Symmetry,Antisymmetric,19889,0.3062,0.3099,1.21,0.4874,0.4853,-0.43
+TransE,Relation_Frequency,Rare (<500),2417,0.3062,0.4306,40.64,0.4874,0.6022,23.56
+TransE,Relation_Frequency,Medium (500-3000),7759,0.3062,0.3078,0.51,0.4874,0.4889,0.32
+TransE,Relation_Frequency,Frequent (>=3000),10262,0.3062,0.2757,-9.96,0.4874,0.4591,-5.79
+TransE,Entity_Degree,Low-Degree (<=42.0),5117,0.3062,0.2141,-30.06,0.4874,0.3879,-20.4
+TransE,Entity_Degree,Mid-Degree (IQR),10211,0.3062,0.2894,-5.48,0.4874,0.4949,1.54
+TransE,Entity_Degree,High-Degree (>=150.9),5110,0.3062,0.4318,41.04,0.4874,0.5719,17.35
+DistMult,Cardinality,1-to-1,192,0.2974,0.4721,58.71,0.4722,0.5547,17.47
+DistMult,Cardinality,1-to-N,1290,0.2974,0.2476,-16.77,0.4722,0.3752,-20.54
+DistMult,Cardinality,N-to-1,4490,0.2974,0.3918,31.73,0.4722,0.4977,5.4
+DistMult,Cardinality,N-to-M,14466,0.2974,0.2703,-9.13,0.4722,0.4718,-0.07
+DistMult,Symmetry,Symmetric,536,0.2974,0.2006,-32.56,0.4722,0.5728,21.3
+DistMult,Symmetry,Antisymmetric,19889,0.2974,0.3002,0.94,0.4722,0.4697,-0.52
+DistMult,Relation_Frequency,Rare (<500),2417,0.2974,0.41,37.83,0.4722,0.5767,22.14
+DistMult,Relation_Frequency,Medium (500-3000),7759,0.2974,0.3027,1.75,0.4722,0.4724,0.05
+DistMult,Relation_Frequency,Frequent (>=3000),10262,0.2974,0.267,-10.24,0.4722,0.4474,-5.25
+DistMult,Entity_Degree,Low-Degree (<=42.0),5117,0.2974,0.2035,-31.58,0.4722,0.3561,-24.59
+DistMult,Entity_Degree,Mid-Degree (IQR),10211,0.2974,0.2901,-2.46,0.4722,0.4828,2.25
+DistMult,Entity_Degree,High-Degree (>=150.9),5110,0.2974,0.4061,36.55,0.4722,0.5672,20.13
+ComplEx,Cardinality,1-to-1,192,0.2759,0.4578,65.9,0.4441,0.5208,17.28
+ComplEx,Cardinality,1-to-N,1290,0.2759,0.2321,-15.89,0.4441,0.3364,-24.24
+ComplEx,Cardinality,N-to-1,4490,0.2759,0.359,30.1,0.4441,0.4526,1.91
+ComplEx,Cardinality,N-to-M,14466,0.2759,0.2517,-8.8,0.4441,0.4501,1.34
+ComplEx,Symmetry,Symmetric,536,0.2759,0.1661,-39.79,0.4441,0.5392,21.41
+ComplEx,Symmetry,Antisymmetric,19889,0.2759,0.279,1.12,0.4441,0.4417,-0.55
+ComplEx,Relation_Frequency,Rare (<500),2417,0.2759,0.4067,47.4,0.4441,0.5656,27.35
+ComplEx,Relation_Frequency,Medium (500-3000),7759,0.2759,0.2922,5.9,0.4441,0.4563,2.75
+ComplEx,Relation_Frequency,Frequent (>=3000),10262,0.2759,0.2328,-15.63,0.4441,0.4063,-8.52
+ComplEx,Entity_Degree,Low-Degree (<=42.0),5117,0.2759,0.1694,-38.61,0.4441,0.3044,-31.46
+ComplEx,Entity_Degree,Mid-Degree (IQR),10211,0.2759,0.268,-2.87,0.4441,0.463,4.26
+ComplEx,Entity_Degree,High-Degree (>=150.9),5110,0.2759,0.3984,44.39,0.4441,0.5462,22.99
+RotatE,Cardinality,1-to-1,192,0.3234,0.4718,45.89,0.507,0.5547,9.41
+RotatE,Cardinality,1-to-N,1290,0.3234,0.2513,-22.3,0.507,0.3775,-25.54
+RotatE,Cardinality,N-to-1,4490,0.3234,0.4135,27.87,0.507,0.5112,0.84
+RotatE,Cardinality,N-to-M,14466,0.3234,0.2999,-7.27,0.507,0.5166,1.89
+RotatE,Symmetry,Symmetric,536,0.3234,0.1789,-44.69,0.507,0.5979,17.94
+RotatE,Symmetry,Antisymmetric,19889,0.3234,0.3275,1.26,0.507,0.5048,-0.44
+RotatE,Relation_Frequency,Rare (<500),2417,0.3234,0.4346,34.39,0.507,0.6074,19.8
+RotatE,Relation_Frequency,Medium (500-3000),7759,0.3234,0.3279,1.38,0.507,0.5102,0.63
+RotatE,Relation_Frequency,Frequent (>=3000),10262,0.3234,0.2938,-9.14,0.507,0.4809,-5.14
+RotatE,Entity_Degree,Low-Degree (<=42.0),5117,0.3234,0.2215,-31.5,0.507,0.3834,-24.37
+RotatE,Entity_Degree,Mid-Degree (IQR),10211,0.3234,0.3095,-4.31,0.507,0.5184,2.25
+RotatE,Entity_Degree,High-Degree (>=150.9),5110,0.3234,0.4533,40.16,0.507,0.6079,19.91
+MuRE,Cardinality,1-to-1,192,0.2751,0.422,53.41,0.434,0.4557,5.0
+MuRE,Cardinality,1-to-N,1290,0.2751,0.2005,-27.11,0.434,0.3035,-30.08
+MuRE,Cardinality,N-to-1,4490,0.2751,0.3663,33.17,0.434,0.4516,4.04
+MuRE,Cardinality,N-to-M,14466,0.2751,0.2515,-8.59,0.434,0.44,1.36
+MuRE,Symmetry,Symmetric,536,0.2751,0.1663,-39.53,0.434,0.4655,7.24
+MuRE,Symmetry,Antisymmetric,19889,0.2751,0.2781,1.09,0.434,0.4332,-0.19
+MuRE,Relation_Frequency,Rare (<500),2417,0.2751,0.3764,36.82,0.434,0.5426,25.01
+MuRE,Relation_Frequency,Medium (500-3000),7759,0.2751,0.2824,2.66,0.434,0.4356,0.36
+MuRE,Relation_Frequency,Frequent (>=3000),10262,0.2751,0.2457,-10.68,0.434,0.4073,-6.17
+MuRE,Entity_Degree,Low-Degree (<=42.0),5117,0.2751,0.1526,-44.53,0.434,0.2751,-36.63
+MuRE,Entity_Degree,Mid-Degree (IQR),10211,0.2751,0.2582,-6.12,0.434,0.4499,3.65
+MuRE,Entity_Degree,High-Degree (>=150.9),5110,0.2751,0.4314,56.83,0.434,0.5615,29.38

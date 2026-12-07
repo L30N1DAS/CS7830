@@ -1,0 +1,6 @@
+Model,Device,Trainable Params,Epochs Completed,Train + Eval Time (min)
+TransE,mps,1886976,110,5.38
+DistMult,mps,1886976,140,8.55
+ComplEx,mps,3773952,40,10.08
+RotatE,mps,3773952,130,14.97
+MuRE,mps,1946322,50,4.36
